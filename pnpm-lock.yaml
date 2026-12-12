@@ -180,8 +180,8 @@ importers:
         version: 7.1.2
     devDependencies:
       '@cloudflare/vitest-plugin':
-        specifier: 1.11.0
-        version: 1.11.0(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)))
+        specifier: 1.11.1
+        version: 1.11.1(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)))
       oxfmt:
         specifier: 0.80.0
         version: 0.80.0
@@ -216,8 +216,8 @@ packages:
       workerd:
         optional: true
 
-  '@cloudflare/vitest-plugin@1.11.0':
-    resolution: {integrity: sha512-B+YM8Hpxdg/zZABAJ+yl8p+O1DgDvq+PzNfseDYF1pmWtqp5dkNrF5jFo5S3ja8LsaxZP9jeCi1IgAVdIerE/Q==}
+  '@cloudflare/vitest-plugin@1.11.1':
+    resolution: {integrity: sha512-r+Y+kD5eX2VmxFgZiZnwS+vVF5sGy5F9Jcl9zm7mbdByX+/SB8FaIA150HQWZ9to3Lx9qPCtdyqVmiJduse9YA==}
     peerDependencies:
       vitest: ^4.1.0 || ^5.0.0
 
@@ -1361,8 +1361,8 @@ packages:
     resolution: {integrity: sha512-QNgCA/axizZ7kv7RV3nwbRoz+w4watBlwIsyXjwgYHw4eSw5BrR1F2152s3Kz+Bzy/YxjKFHrZl3LzBRbPgYoQ==}
     engines: {node: '>=22.0.0'}
 
-  miniflare@5.20261207.0:
-    resolution: {integrity: sha512-3y9//Uy7zv87kvpmaZ1uenv0lpKrohsoYNYo/yHshHwZcdII359NPcnir+9iKGrEm4/2X5e3Coh8EO4ptweXQQ==}
+  miniflare@5.20261207.1:
+    resolution: {integrity: sha512-GnsYrwst8LwY15YjhY5T0+v/cZeLeSwXqlzqjbjluFjhIhuSFnFggaTEb5xBUX5Oa5zd2GZORSOiro114WRXkA==}
     engines: {node: '>=22.12.0'}
     peerDependencies:
       kerberos: ^2.0.0
@@ -1658,11 +1658,11 @@ snapshots:
     optionalDependencies:
       workerd: 1.20261019.1
 
-  '@cloudflare/vitest-plugin@1.11.0(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)))':
+  '@cloudflare/vitest-plugin@1.11.1(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)))':
     dependencies:
       cjs-module-lexer: 1.2.3
       esbuild: 0.28.2
-      miniflare: 5.20261207.0(@types/node@26.6.12)
+      miniflare: 5.20261207.1(@types/node@26.6.12)
       vitest: 5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2))
       zod: 4.6.6
     transitivePeerDependencies:
@@ -2388,7 +2388,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  miniflare@5.20261207.0(@types/node@26.6.12):
+  miniflare@5.20261207.1(@types/node@26.6.12):
     dependencies:
       '@cloudflare/workers-types': 5.20261207.1
       '@cspotcode/source-map-support': 0.8.1
