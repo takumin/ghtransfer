@@ -1,18 +1,18 @@
 {
   "checksums": [
     {
-      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.0.2/editorconfig-checker-darwin-all.tar.gz",
-      "checksum": "FF59F57717D95FC62B8E372C8051DBBB766F7D660942409A85D027B0FEB2422C",
+      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.1.0/editorconfig-checker-darwin-all.tar.gz",
+      "checksum": "B3546685561E12478214289300FF6BE7B84991C32026540F416ADA8F62F98A32",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.0.2/editorconfig-checker-linux-amd64.tar.gz",
-      "checksum": "44EFAEF3ED14C6AB52EB87481D78E5E5C204796DCCF26E2F4598A61BA17F8003",
+      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.1.0/editorconfig-checker-linux-amd64.tar.gz",
+      "checksum": "2F83E123EAA339172D06548ED726A969D774965B4DDC76CAD314959080C2337E",
       "algorithm": "sha256"
     },
     {
-      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.0.2/editorconfig-checker-linux-arm64.tar.gz",
-      "checksum": "ABAD76DA8C9950FDC2A314BCD66969172AA823E9C595FA7E3A389A91E34D025E",
+      "id": "github_release/github.com/editorconfig-checker/editorconfig-checker/v4.1.0/editorconfig-checker-linux-arm64.tar.gz",
+      "checksum": "ED84E86445D4880CC6098626B70C70E74348A9CE6831842FDC56F0CF16CD28E9",
       "algorithm": "sha256"
     },
     {
